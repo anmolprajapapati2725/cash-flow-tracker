@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cash Flow Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Cash-Flow Tracker</h1>
+
+    <div class="input-box">
+      <label>Total Salary</label>
+      <input type="number" id="salaryInput" placeholder="Enter salary">
+    </div>
+
+    <button id="saveSalaryBtn">Save Salary</button>
+
+    <div class="input-box">
+      <label>Expense Name</label>
+      <input type="text" id="expenseName" placeholder="Expense name">
+    </div>
+
+    <div class="input-box">
+      <label>Expense Amount</label>
+      <input type="number" id="expenseAmount" placeholder="Expense amount">
+    </div>
+
+    <button id="addExpenseBtn">Add Expense</button>
+
+    <p class="error" id="errorMsg"></p>
+
+    <div class="summary">
+
+      <p>Salary: ₹<span id="salaryDisplay">0</span></p>
+
+      <p>Total Expenses: ₹<span id="expenseDisplay">0</span></p>
+
+      <p>Remaining Balance: ₹<span id="balanceDisplay">0</span></p>
+
+    </div>
+
+    <ul id="expenseList"></ul>
+
+    <div class="chart-box">
+      <canvas id="expenseChart"></canvas>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
